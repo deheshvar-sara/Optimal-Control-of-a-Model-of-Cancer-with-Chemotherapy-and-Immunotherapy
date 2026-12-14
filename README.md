@@ -1,0 +1,2 @@
+# Optimal-Control-of-a-Model-of-Cancer-with-Chemotherapy-and-Immunotherapy
+In this project, I used Calculus of Variations and the Hamiltonian method for optimal control with two inputs: the doses of chemotherapy and immunotherapy. I investigated how these treatments affect tumor growth and whether immunotherapy alone could affect the tumor and, if so, how. I also used a Genetic Algorithm to find the optimal solution.
